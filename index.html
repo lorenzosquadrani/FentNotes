@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge Notes</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+display:flex;
+min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:230px;
+background:#1e293b;
+color:white;
+padding:30px 20px;
+display:flex;
+flex-direction:column;
+}
+
+.sidebar h2{
+margin-bottom:25px;
+font-weight:600;
+}
+
+.sidebar a{
+text-decoration:none;
+color:#cbd5f5;
+margin:8px 0;
+padding:8px 10px;
+border-radius:6px;
+transition:0.2s;
+}
+
+.sidebar a:hover{
+background:#334155;
+color:white;
+}
+
+/* Main */
+
+.main{
+flex:1;
+padding:40px;
+}
+
+/* Header */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:30px;
+}
+
+.title{
+font-size:28px;
+font-weight:700;
+}
+
+.search{
+padding:10px 14px;
+border-radius:8px;
+border:1px solid #d1d5db;
+width:220px;
+}
+
+/* Hero */
+
+.hero{
+background:white;
+padding:40px;
+border-radius:14px;
+box-shadow:0 8px 25px rgba(0,0,0,0.05);
+margin-bottom:35px;
+}
+
+.hero h1{
+font-size:34px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#555;
+}
+
+/* Topic Grid */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+gap:22px;
+}
+
+/* Card */
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.05);
+transition:0.25s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+
+.card h3{
+margin-bottom:8px;
+}
+
+.card p{
+font-size:14px;
+color:#666;
+}
+
+/* Footer */
+
+.footer{
+margin-top:50px;
+font-size:13px;
+color:#888;
+text-align:center;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.sidebar{
+display:none;
+}
+
+.main{
+padding:25px;
+}
+
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.search{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>📚 Notes</h2>
+
+<a href="#">Home</a>
+<a href="#">Mathematics</a>
+<a href="#">Computer Science</a>
+<a href="#">Physics</a>
+<a href="#">Philosophy</a>
+<a href="#">Languages</a>
+<a href="#">Projects</a>
+<a href="#">Random Ideas</a>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+<div class="title">Knowledge Base</div>
+<input class="search" placeholder="Search notes...">
+</div>
+
+<div class="hero">
+<h1>My Notes Collection</h1>
+<p>A growing collection of notes, references, and thoughts across many topics.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>📐 Mathematics</h3>
+<p>Algebra, calculus, number theory and proofs.</p>
+</div>
+
+<div class="card">
+<h3>💻 Programming</h3>
+<p>Algorithms, languages, and software development notes.</p>
+</div>
+
+<div class="card">
+<h3>⚛ Physics</h3>
+<p>Concepts from mechanics to quantum theory.</p>
+</div>
+
+<div class="card">
+<h3>🌍 Geography</h3>
+<p>Countries, cultures, and global knowledge.</p>
+</div>
+
+<div class="card">
+<h3>📜 History</h3>
+<p>Important events, timelines and civilizations.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Philosophy</h3>
+<p>Ideas from ancient to modern thinkers.</p>
+</div>
+
+<div class="card">
+<h3>🗣 Languages</h3>
+<p>Grammar notes and vocabulary collections.</p>
+</div>
+
+<div class="card">
+<h3>🔬 Science</h3>
+<p>General science topics and explanations.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Projects</h3>
+<p>Personal builds, experiments and ideas.</p>
+</div>
+
+<div class="card">
+<h3>📝 Random Notes</h3>
+<p>Short ideas and quick references.</p>
+</div>
+
+</div>
+
+<div class="footer">
+Made for personal knowledge collection
+</div>
+
+</div>
+
+</body>
+</html>
